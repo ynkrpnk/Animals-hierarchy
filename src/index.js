@@ -243,3 +243,7 @@ animals.forEach(animal => {
 console.log(Dog.maxAge);
 console.log(Dolphin.maxWeight);
 console.log(Human.maxAge);
+
+
+
+let commit;
